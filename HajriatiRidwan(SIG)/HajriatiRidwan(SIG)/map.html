@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_d3fd33a41c7346c0813f5a5e28d41625 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_d3fd33a41c7346c0813f5a5e28d41625" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_d3fd33a41c7346c0813f5a5e28d41625 = L.map(
+                "map_d3fd33a41c7346c0813f5a5e28d41625",
+                {
+                    center: [-5.295005, 122.296581],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 12,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_ab4108d3318b5c10dd8f9248b318895a = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_ab4108d3318b5c10dd8f9248b318895a.addTo(map_d3fd33a41c7346c0813f5a5e28d41625);
+        
+    
+            var marker_2be801fe7b9912f45ee8a62451774537 = L.marker(
+                [-5.284547, 122.287218],
+                {
+}
+            ).addTo(map_d3fd33a41c7346c0813f5a5e28d41625);
+        
+    
+            marker_2be801fe7b9912f45ee8a62451774537.bindTooltip(
+                `<div>
+                     Masjid Nurul Yaqin
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var polygon_e8a21154c1f054fc04244c633f678b90 = L.polygon(
+                [[-5.303494, 122.294994], [-5.284464, 122.311346], [-5.270647, 122.292192], [-5.288909, 122.274484]],
+                {"bubblingMouseEvents": true, "color": "brown", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "brown", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_d3fd33a41c7346c0813f5a5e28d41625);
+        
+    
+            polygon_e8a21154c1f054fc04244c633f678b90.bindTooltip(
+                `<div>
+                     Mawasangka
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var poly_line_1b3f1a120965a517a6118363b9edb82d = L.polyline(
+                [[-5.285023, 122.289799], [-5.289638, 122.285562], [-5.29018, 122.285097], [-5.295001, 122.282524]],
+                {"bubblingMouseEvents": true, "color": "brown", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "brown", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_d3fd33a41c7346c0813f5a5e28d41625);
+        
+    
+            poly_line_1b3f1a120965a517a6118363b9edb82d.bindTooltip(
+                `<div>
+                     Jl. Ma'Arafah
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            tile_layer_ab4108d3318b5c10dd8f9248b318895a.addTo(map_d3fd33a41c7346c0813f5a5e28d41625);
+        
+    
+            var poly_line_f50ec024a5e0a057f997b6c08c9cbe70 = L.polyline(
+                [[-5.285023, 122.289799], [-5.289638, 122.285562], [-5.29018, 122.285097], [-5.295001, 122.282524]],
+                {"bubblingMouseEvents": true, "color": "grey", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "grey", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_d3fd33a41c7346c0813f5a5e28d41625);
+        
+    
+            poly_line_f50ec024a5e0a057f997b6c08c9cbe70.bindTooltip(
+                `<div>
+                     Jl. Ma'Arafah
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+</script>
+</html>
